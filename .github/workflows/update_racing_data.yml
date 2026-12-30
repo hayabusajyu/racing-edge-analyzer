@@ -1,0 +1,40 @@
+name: Update Racing Data JSON
+
+on:
+  schedule:
+    # 毎日 JST 08:30 / 12:30 / 16:00 に自動実行
+    - cron: '30 23 * * *'
+    - cron: '30 3 * * *'
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Fetch today's racing data (Keiba, Keirin, Boat)
+        run: |
+          DATE_JST=$(TZ=Asia/Tokyo date +%Y%m%d)
+          python3 fetch_racing_data.py --date "$DATE_JST" --out racing_data_latest.json
+
+      - name: Commit updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add racing_data_latest.json
+          git diff --cached --quiet || git commit -m "chore: update racing_data_latest.json ($(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M JST'))"
+          git push
