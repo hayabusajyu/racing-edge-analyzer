@@ -34,6 +34,30 @@ STADIUM_NAMES = {
 }
 
 
+
+def decode_html(res: requests.Response) -> str:
+    """meta charset と実バイト列から UTF-8 / EUC-JP / CP932 を自動判別して文字化けを防止する"""
+    raw = res.content
+    head = raw[:4096].decode("ascii", errors="ignore").lower()
+    candidates = []
+    if "euc-jp" in head:
+        candidates.append("euc-jp")
+    elif "shift_jis" in head or "shift-jis" in head or "sjis" in head:
+        candidates.append("cp932")
+    elif "utf-8" in head or "utf8" in head:
+        candidates.append("utf-8")
+    # フォールバック順（厳格デコードで   が出ないものを優先）
+    for enc in ["utf-8", "euc-jp", "cp932"]:
+        if enc not in candidates:
+            candidates.append(enc)
+    for enc in candidates:
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw.decode(res.apparent_encoding or "utf-8", errors="replace")
+
+
 def safe_get(url: str, timeout: int = 15, encoding: Optional[str] = None) -> Optional[requests.Response]:
     try:
         res = requests.get(url, headers=HEADERS, timeout=timeout)
@@ -104,11 +128,11 @@ def fetch_keiba_netkeiba(date_str: str, is_nar: bool = False, max_races: int = 3
     """netkeiba の開催レース一覧から出馬表（馬番・馬名・騎手・斤量・オッズ）を取得"""
     base = "https://nar.netkeiba.com" if is_nar else "https://race.netkeiba.com"
     list_url = f"{base}/top/race_list_sub.html?kaisai_date={date_str}"
-    res = safe_get(list_url, encoding="utf-8")
+    res = safe_get(list_url)
     if not res:
         return []
 
-    soup = BeautifulSoup(res.text, "html.parser")
+    soup = BeautifulSoup(decode_html(res), "html.parser")
     race_ids = []
     for a in soup.select("a[href*='race_id=']"):
         m = re.search(r"race_id=(\d{12})", a.get("href", ""))
@@ -121,10 +145,10 @@ def fetch_keiba_netkeiba(date_str: str, is_nar: bool = False, max_races: int = 3
     for rid in race_ids:
         time.sleep(0.8)  # polite interval
         shutuba_url = f"{base}/race/shutuba.html?race_id={rid}"
-        r_res = safe_get(shutuba_url, encoding="euc-jp")
+        r_res = safe_get(shutuba_url)
         if not r_res:
             continue
-        rsoup = BeautifulSoup(r_res.text, "html.parser")
+        rsoup = BeautifulSoup(decode_html(r_res), "html.parser")
         title_el = rsoup.select_one(".RaceName")
         race_title = title_el.get_text(strip=True) if title_el else f"レース {rid}"
         entries = []
@@ -172,10 +196,10 @@ def fetch_keiba_netkeiba(date_str: str, is_nar: bool = False, max_races: int = 3
 def fetch_keirin_netkeiba(date_str: str, max_races: int = 3) -> List[Dict[str, Any]]:
     """netkeiba競輪の開催ページから出走表（車番・選手名・府県・競走得点・脚質）を取得"""
     url = f"https://keirin.netkeiba.com/top/race_list_sub.html?kaisai_date={date_str}"
-    res = safe_get(url, encoding="utf-8")
+    res = safe_get(url)
     if not res:
         return []
-    soup = BeautifulSoup(res.text, "html.parser")
+    soup = BeautifulSoup(decode_html(res), "html.parser")
     race_ids = []
     for a in soup.select("a[href*='race_id=']"):
         m = re.search(r"race_id=(\d{10,12})", a.get("href", ""))
@@ -188,10 +212,10 @@ def fetch_keirin_netkeiba(date_str: str, max_races: int = 3) -> List[Dict[str, A
     for rid in race_ids:
         time.sleep(0.8)
         card_url = f"https://keirin.netkeiba.com/race/entry/?race_id={rid}"
-        r_res = safe_get(card_url, encoding="utf-8")
+        r_res = safe_get(card_url)
         if not r_res:
             continue
-        rsoup = BeautifulSoup(r_res.text, "html.parser")
+        rsoup = BeautifulSoup(decode_html(r_res), "html.parser")
         title_el = rsoup.select_one(".RaceName, h1")
         race_title = title_el.get_text(" ", strip=True)[:32] if title_el else f"競輪 {rid}"
         entries = []
