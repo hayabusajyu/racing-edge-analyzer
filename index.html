@@ -153,197 +153,89 @@
     <!--  TAB 1: MULTI-YEAR HISTORICAL SIMULATION & STRATEGY COMPARISON      -->
     <!-- =================================================================== -->
     <div id="simView" class="space-y-5">
-
-      <!-- Simulation Sport Selector & Unit Bet -->
-      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3">
+      <!-- LIVE REAL-ODDS RULE JUDGE & STAKING VIEW -->
+      <div id="liveJudgeCard" class="bg-gradient-to-br from-sky-950/70 via-slate-900/95 to-emerald-950/60 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xl border-2 border-sky-400/80">
+        <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h2 class="text-base font-bold text-slate-900">複数年バックテスト：理論買い vs 一般的な買い方（差を検証）</h2>
-            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">収録データはすべて公式確定の過去実績（競馬10年・競輪男女計10戦・ボート10年）。仮想データ・推測数値は一切不使用。</p>
+            <h2 class="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
+              <i data-lucide="calculator" class="w-4 h-4 text-sky-300"></i>
+              <span>投票直前・実オッズ即判定＆推奨ベット額ビュー（2026実測ルール準拠）</span>
+            </h2>
+            <p class="text-[11px] text-sky-100/90 mt-0.5">
+              実オッズとモデル予測勝率を入れると、EV_live・EV_proxy・検証済みROI 100%超ルールへの合致・100円単位の推奨額を即座に算出します
+            </p>
           </div>
-          <div class="flex items-center gap-2">
-            <label for="simUnitBet" class="text-xs font-medium text-slate-600">1レース基準額:</label>
-            <select id="simUnitBet" class="bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1 text-xs font-semibold">
-              <option value="100">¥100</option>
-              <option value="1000" selected>¥1,000</option>
-              <option value="5000">¥5,000</option>
-              <option value="10000">¥10,000</option>
+          <span id="ljBadge" class="px-3 py-1 rounded-full text-xs font-extrabold border bg-slate-800 text-slate-200 border-slate-600">判定中...</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-[11px]">
+          <label class="block">
+            <span class="text-slate-300 font-semibold">現在資金 (¥)</span>
+            <input id="ljBank" type="number" min="1000" step="1000" value="100000" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
+          </label>
+          <label class="block">
+            <span class="text-slate-300 font-semibold">モデル勝率 p_189v (%)</span>
+            <input id="ljProb" type="number" min="1" max="99" step="0.5" value="45.0" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
+          </label>
+          <label class="block">
+            <span class="text-slate-300 font-semibold">投票直前の実オッズ (倍)</span>
+            <input id="ljOdds" type="number" min="1.0" max="500" step="0.1" value="3.8" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
+          </label>
+          <label class="block">
+            <span class="text-slate-300 font-semibold">市場代理勝率 p_mkt (%)</span>
+            <input id="ljMktP" type="number" min="1" max="99" step="0.5" value="27.0" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
+          </label>
+          <label class="block">
+            <span class="text-slate-300 font-semibold">水面状況</span>
+            <select id="ljWater" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2 py-1.5 text-white focus:border-sky-400 focus:outline-none">
+              <option value="calm">静水面 (風≤2・波≤2)</option>
+              <option value="normal" selected>通常水面</option>
+              <option value="rough">荒れ水面 (風≥5/波≥4)</option>
             </select>
+          </label>
+          <label class="block">
+            <span class="text-slate-300 font-semibold">券種</span>
+            <select id="ljType" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2 py-1.5 text-white focus:border-sky-400 focus:outline-none">
+              <option value="win" selected>単勝</option>
+              <option value="place">複勝</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-5 gap-2">
+          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-slate-700/80">
+            <div class="text-[10px] text-slate-400">実オッズ期待値 (EV_live)</div>
+            <div id="ljEvLive" class="text-lg font-extrabold font-mono text-emerald-300">--</div>
+            <div class="text-[9.5px] text-slate-400">p_189v × 実オッズ</div>
+          </div>
+          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-slate-700/80">
+            <div class="text-[10px] text-slate-400">代理EV (EV_proxy)</div>
+            <div id="ljEvProxy" class="text-lg font-extrabold font-mono text-sky-300">--</div>
+            <div class="text-[9.5px] text-slate-400">p_189v ÷ p_mkt</div>
+          </div>
+          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-emerald-500/50">
+            <div class="text-[10px] text-emerald-200 font-bold">推奨: 均等1%固定</div>
+            <div id="ljStake1pct" class="text-lg font-extrabold font-mono text-white">--</div>
+            <div class="text-[9.5px] text-slate-400">MaxDD 19〜37%で最安定</div>
+          </div>
+          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-amber-500/40">
+            <div class="text-[10px] text-amber-200">控えめ: 1/4ケリー (上限5%)</div>
+            <div id="ljStakeQ" class="text-lg font-extrabold font-mono text-amber-300">--</div>
+            <div class="text-[9.5px] text-slate-400">推定誤差耐性を優先</div>
+          </div>
+          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-rose-500/35">
+            <div class="text-[10px] text-rose-200">参考: 1/2ケリー (上限5%)</div>
+            <div id="ljStakeH" class="text-lg font-extrabold font-mono text-rose-300">--</div>
+            <div class="text-[9.5px] text-slate-400">高ボラティリティ注意</div>
           </div>
         </div>
 
-        <div class="flex flex-wrap gap-2">
-          <button data-sim-sport="keiba" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🏇 競馬：有馬記念（過去10年 2017–2026）</button>
-          <button data-sim-sport="keirin" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🚴 競輪：GP男子5年＆ガールズ5年（2021–2025）</button>
-          <button data-sim-sport="boat" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🚤 ボート：QC優勝戦（過去10年 2016–2025）</button>
+        <div class="bg-slate-950/75 rounded-xl p-2.5 border border-slate-700/70">
+          <div class="text-[10.5px] font-bold text-sky-200 mb-1.5">検証済みROI 100%超ルール合致チェック（未知2026年実測）</div>
+          <div id="ljRulesList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5 text-[10.5px]"></div>
         </div>
+      </div>
 
-        <!-- Strategy Comparison Cards -->
-        <div id="simComparisonGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3.5"></div>
-
-        <!-- Difference Callout -->
-        <div id="simDiffCallout" class="rounded-xl p-3.5 border text-xs sm:text-sm leading-relaxed"></div>
-      </section>
-
-      <!-- Simulation Charts -->
-      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
-          <h3 class="text-sm font-bold text-slate-900 mb-2">累計収支の推移（戦略ごとの差）</h3>
-          <div class="relative h-72"><canvas id="simProfitChart"></canvas></div>
-        </div>
-        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
-          <h3 class="text-sm font-bold text-slate-900 mb-2">回収率 (%) の比較</h3>
-          <div class="relative h-72"><canvas id="simRoiChart"></canvas></div>
-        </div>
-      </section>
-
-      <!-- Real Historical Data Table -->
-      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-        <div class="px-4 py-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
-          <h3 id="simTableTitle" class="text-sm font-bold text-slate-900">年別 公式確定実績データ</h3>
-          <span id="simSourceNote" class="text-[11px] text-slate-500"></span>
-        </div>
-        <div class="overflow-x-auto table-scroll">
-          <table class="w-full text-xs sm:text-sm min-w-[740px]">
-            <thead id="simTableHead" class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left"></thead>
-            <tbody id="simTableBody" class="divide-y divide-slate-100"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- 1,067-RACE MODEL OPTIMIZATION & CALIBRATION REPORT -->
-      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
-              <i data-lucide="flask-conical" class="w-4 h-4 text-sky-600"></i>
-              <span>実レース1,067件によるモデル反復微修正レポート（v1 → v4完成版）</span>
-            </h2>
-            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">
-              学習期間：2026/12/24〜12/27（671戦） ／ 未知検証期間：2026/12/28〜12/29（396戦・Boatrace Open API公式確定実績）
-            </p>
-          </div>
-          <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">v4適用済（L2=2.0）</span>
-        </div>
-
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-[10px] text-slate-500">Log-Loss（誤差・低いほど高精度）</div>
-            <div class="text-xl font-bold tabular-nums text-emerald-600 mt-0.5">1.4115 → 1.2447</div>
-            <div class="text-[10px] text-slate-500">v1比 <strong>-11.8%</strong> 誤差削減</div>
-          </div>
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-[10px] text-slate-500">Top2以内 的中率（未知396戦）</div>
-            <div class="text-xl font-bold tabular-nums text-sky-700 mt-0.5">67.2% → 75.0%</div>
-            <div class="text-[10px] text-slate-500">v1比 <strong>+7.8pt</strong> 向上</div>
-          </div>
-          <div class="bg-emerald-50 rounded-xl p-3 border border-emerald-200">
-            <div class="text-[10px] text-emerald-800">高確信フィルタ（p≥62%・137戦）</div>
-            <div class="text-xl font-bold tabular-nums text-emerald-700 mt-0.5">的中 78.1%</div>
-            <div class="text-[10px] text-emerald-700">単勝回収率 <strong>98.1%</strong>（控除後75%比 +23.1pt）</div>
-          </div>
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-[10px] text-slate-500">発見された最大エッジ要因</div>
-            <div class="text-sm font-bold text-slate-900 mt-1">F持ち(-0.67) / スリット凹み</div>
-            <div class="text-[10px] text-slate-500">場別イン率(+1.71)・ダッシュST(+0.41)</div>
-          </div>
-        </div>
-
-        <div class="overflow-x-auto table-scroll">
-          <table class="w-full text-xs min-w-[720px]">
-            <thead class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left">
-              <tr>
-                <th class="px-2.5 py-2">モデルバージョン</th>
-                <th class="px-2.5 py-2 text-right">Log-Loss</th>
-                <th class="px-2.5 py-2 text-right">Brier</th>
-                <th class="px-2.5 py-2 text-right">Top1的中率</th>
-                <th class="px-2.5 py-2 text-right">Top2的中率</th>
-                <th class="px-2.5 py-2 text-right">全戦単勝回収</th>
-                <th class="px-2.5 py-2 text-right bg-emerald-50 text-emerald-900">高確信(≥62%)的中/回収</th>
-              </tr>
-            </thead>
-            <tbody id="modelIterTableBody" class="divide-y divide-slate-100"></tbody>
-          </table>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-xs font-bold text-slate-800 mb-2">確率キャリブレーション検証（未知396戦＝2,376艇）</div>
-            <div class="relative h-60"><canvas id="calibrationChart"></canvas></div>
-          </div>
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-xs font-bold text-slate-800 mb-2">全1,067戦 コース別1着率 &amp; 3連単配当帯分布</div>
-            <div class="relative h-60"><canvas id="patternDistChart"></canvas></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 2,314-RACE × 12,000-PATTERN REGIME-SWITCHING ANALYSIS -->
-      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
-              <i data-lucide="git-branch" class="w-4 h-4 text-emerald-600"></i>
-              <span>2,314戦 × 12,000パターン探索：条件（変数）別・最適モデル自動選択</span>
-            </h2>
-            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">
-              期間：2026/12/16〜12/29（14日間・学習1,582戦 / 未知検証732戦）。30変数（天気・風・波・気温・水温・曜日・年齢・体重・地元支部・機力・ST凹み・直前R結果）で6モデルを競わせ、<strong>状況別に1位が逆転する現象</strong>を検証。
-            </p>
-          </div>
-          <span class="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-[11px] font-bold">12,000通り検証済</span>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
-          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3">
-            <div class="font-bold text-emerald-900">最良ブレンド（Pattern #8237）</div>
-            <div class="text-lg font-bold tabular-nums text-emerald-700 mt-0.5">LL 1.2493 / 高確信74.3%</div>
-            <div class="text-[11px] text-emerald-800 mt-1">高確信261戦で単勝回収率 <strong>95.7%</strong>（控除後75%比 +20.7pt）。M4(42.5%)+M5(27.6%)+M6(16.4%)+M2(10.0%)の統合が最強。</div>
-          </div>
-          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3">
-            <div class="font-bold text-rose-900">最悪ブレンド（Pattern #9434）</div>
-            <div class="text-lg font-bold tabular-nums text-rose-700 mt-0.5">LL 1.4677（誤差 +17.5%悪化）</div>
-            <div class="text-[11px] text-rose-800 mt-1">M1（コース固定のみ）に92.1%依存＋過学習温度1.32。F持ち・機力・ST・天候を無視したため大敗。</div>
-          </div>
-          <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-3">
-            <div class="font-bold text-indigo-900">逆転採用（レジーム切替の発見）</div>
-            <div class="text-sm font-bold text-indigo-800 mt-1">単体下位モデルが特定条件で単独1位</div>
-            <div class="text-[11px] text-indigo-900 mt-1">全体5位のM6（30変数）が<strong>強風(≥4m)で1位(57.3%的中)</strong>。M2（年齢・体重・地力）が<strong>土日開催で1位</strong>。</div>
-          </div>
-        </div>
-
-        <div class="overflow-x-auto table-scroll">
-          <table class="w-full text-xs min-w-[740px]">
-            <thead class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left">
-              <tr>
-                <th class="px-2.5 py-2">レース条件（レジーム変数）</th>
-                <th class="px-2.5 py-2 text-right">検証数</th>
-                <th class="px-2.5 py-2 bg-emerald-50 text-emerald-900">採用：最適モデル</th>
-                <th class="px-2.5 py-2 text-right bg-emerald-50 text-emerald-900">最適LL / 的中</th>
-                <th class="px-2.5 py-2 text-rose-800">最悪モデル</th>
-                <th class="px-2.5 py-2 text-right">誤差改善幅</th>
-              </tr>
-            </thead>
-            <tbody id="regimeMatrixBody" class="divide-y divide-slate-100"></tbody>
-          </table>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-xs font-bold text-slate-800 mb-2">6モデル単体 vs 12,000パターン最良/最悪（Log-Loss比較）</div>
-            <div class="relative h-60"><canvas id="regimeCompareChart"></canvas></div>
-          </div>
-          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
-            <div class="text-xs font-bold text-slate-800 mb-2">なぜ効くのか：M6統合モデルの上位変数重要度（|重み|）</div>
-            <div class="relative h-60"><canvas id="featureImpChart"></canvas></div>
-          </div>
-        </div>
-
-        <div class="text-[11px] text-slate-500 leading-relaxed bg-slate-50 rounded-xl p-3 border border-slate-200">
-          <strong>対象データの範囲について：</strong>上記2,314戦・12,000パターン探索は公開APIから取得できるボートレース公式確定データ（天気・風・波・気温・水温・曜日・年齢・体重・支部・機力・ST・F数・直前R結果）で実測したものです。競馬（馬体重・馬齢・馬身・騎手・湿度）や競輪（バンク・天候・選手年齢・ライン）についても、<code>fetch_racing_data.py</code> で日々のデータを蓄積すれば同じ多変数・レジーム切替ロジックにそのまま接続できます。
-        </div>
-      </section>
-
-      <!-- NEW #1 ALL-TIME RECORD: FREE PREVIEWS/V2 (EXHIBITION TIME/ST/COURSE/TILT) + 10YR ELO -->
       <!-- GEN EVOLUTION: 7-FAMILY MULTI-ALGO + DAILY TOP-K EV + TREESHAP -->
       <div id="genEvolutionCard" class="bg-gradient-to-br from-violet-950/65 via-slate-900/95 to-sky-950/60 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xl border-2 border-violet-400/80">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -611,89 +503,6 @@
         </div>
       </div>
 
-      <!-- LIVE REAL-ODDS RULE JUDGE & STAKING VIEW -->
-      <div id="liveJudgeCard" class="bg-gradient-to-br from-sky-950/70 via-slate-900/95 to-emerald-950/60 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xl border-2 border-sky-400/80">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h2 class="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
-              <i data-lucide="calculator" class="w-4 h-4 text-sky-300"></i>
-              <span>投票直前・実オッズ即判定＆推奨ベット額ビュー（2026実測ルール準拠）</span>
-            </h2>
-            <p class="text-[11px] text-sky-100/90 mt-0.5">
-              実オッズとモデル予測勝率を入れると、EV_live・EV_proxy・検証済みROI 100%超ルールへの合致・100円単位の推奨額を即座に算出します
-            </p>
-          </div>
-          <span id="ljBadge" class="px-3 py-1 rounded-full text-xs font-extrabold border bg-slate-800 text-slate-200 border-slate-600">判定中...</span>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-[11px]">
-          <label class="block">
-            <span class="text-slate-300 font-semibold">現在資金 (¥)</span>
-            <input id="ljBank" type="number" min="1000" step="1000" value="100000" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
-          </label>
-          <label class="block">
-            <span class="text-slate-300 font-semibold">モデル勝率 p_189v (%)</span>
-            <input id="ljProb" type="number" min="1" max="99" step="0.5" value="45.0" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
-          </label>
-          <label class="block">
-            <span class="text-slate-300 font-semibold">投票直前の実オッズ (倍)</span>
-            <input id="ljOdds" type="number" min="1.0" max="500" step="0.1" value="3.8" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
-          </label>
-          <label class="block">
-            <span class="text-slate-300 font-semibold">市場代理勝率 p_mkt (%)</span>
-            <input id="ljMktP" type="number" min="1" max="99" step="0.5" value="27.0" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2.5 py-1.5 font-mono text-white focus:border-sky-400 focus:outline-none">
-          </label>
-          <label class="block">
-            <span class="text-slate-300 font-semibold">水面状況</span>
-            <select id="ljWater" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2 py-1.5 text-white focus:border-sky-400 focus:outline-none">
-              <option value="calm">静水面 (風≤2・波≤2)</option>
-              <option value="normal" selected>通常水面</option>
-              <option value="rough">荒れ水面 (風≥5/波≥4)</option>
-            </select>
-          </label>
-          <label class="block">
-            <span class="text-slate-300 font-semibold">券種</span>
-            <select id="ljType" class="mt-1 w-full bg-slate-950/90 border border-slate-600 rounded-lg px-2 py-1.5 text-white focus:border-sky-400 focus:outline-none">
-              <option value="win" selected>単勝</option>
-              <option value="place">複勝</option>
-            </select>
-          </label>
-        </div>
-
-        <div class="grid grid-cols-2 lg:grid-cols-5 gap-2">
-          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-slate-700/80">
-            <div class="text-[10px] text-slate-400">実オッズ期待値 (EV_live)</div>
-            <div id="ljEvLive" class="text-lg font-extrabold font-mono text-emerald-300">--</div>
-            <div class="text-[9.5px] text-slate-400">p_189v × 実オッズ</div>
-          </div>
-          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-slate-700/80">
-            <div class="text-[10px] text-slate-400">代理EV (EV_proxy)</div>
-            <div id="ljEvProxy" class="text-lg font-extrabold font-mono text-sky-300">--</div>
-            <div class="text-[9.5px] text-slate-400">p_189v ÷ p_mkt</div>
-          </div>
-          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-emerald-500/50">
-            <div class="text-[10px] text-emerald-200 font-bold">推奨: 均等1%固定</div>
-            <div id="ljStake1pct" class="text-lg font-extrabold font-mono text-white">--</div>
-            <div class="text-[9.5px] text-slate-400">MaxDD 19〜37%で最安定</div>
-          </div>
-          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-amber-500/40">
-            <div class="text-[10px] text-amber-200">控えめ: 1/4ケリー (上限5%)</div>
-            <div id="ljStakeQ" class="text-lg font-extrabold font-mono text-amber-300">--</div>
-            <div class="text-[9.5px] text-slate-400">推定誤差耐性を優先</div>
-          </div>
-          <div class="bg-slate-950/80 rounded-xl p-2.5 border border-rose-500/35">
-            <div class="text-[10px] text-rose-200">参考: 1/2ケリー (上限5%)</div>
-            <div id="ljStakeH" class="text-lg font-extrabold font-mono text-rose-300">--</div>
-            <div class="text-[9.5px] text-slate-400">高ボラティリティ注意</div>
-          </div>
-        </div>
-
-        <div class="bg-slate-950/75 rounded-xl p-2.5 border border-slate-700/70">
-          <div class="text-[10.5px] font-bold text-sky-200 mb-1.5">検証済みROI 100%超ルール合致チェック（未知2026年実測）</div>
-          <div id="ljRulesList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5 text-[10.5px]"></div>
-        </div>
-      </div>
-
       <!-- KELLY & DRAWDOWN SIMULATION (UNSEEN 2026) -->
       <div id="kellySimCard" class="bg-gradient-to-br from-slate-900/95 via-indigo-950/50 to-emerald-950/50 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xl border-2 border-indigo-400/75">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -950,7 +759,208 @@
         </p>
       </div>
 
-      <!-- 189v LEAK-FREE EV_PROXY VALIDATION & ROI>100% ZONES -->
+      <!-- Simulation Sport Selector & Unit Bet -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">複数年バックテスト：理論買い vs 一般的な買い方（差を検証）</h2>
+            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">収録データはすべて公式確定の過去実績（競馬10年・競輪男女計10戦・ボート10年）。仮想データ・推測数値は一切不使用。</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label for="simUnitBet" class="text-xs font-medium text-slate-600">1レース基準額:</label>
+            <select id="simUnitBet" class="bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1 text-xs font-semibold">
+              <option value="100">¥100</option>
+              <option value="1000" selected>¥1,000</option>
+              <option value="5000">¥5,000</option>
+              <option value="10000">¥10,000</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button data-sim-sport="keiba" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🏇 競馬：有馬記念（過去10年 2017–2026）</button>
+          <button data-sim-sport="keirin" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🚴 競輪：GP男子5年＆ガールズ5年（2021–2025）</button>
+          <button data-sim-sport="boat" class="sim-sport-btn px-3 py-1.5 rounded-xl text-xs font-bold transition">🚤 ボート：QC優勝戦（過去10年 2016–2025）</button>
+        </div>
+
+        <!-- Strategy Comparison Cards -->
+        <div id="simComparisonGrid" class="grid grid-cols-1 md:grid-cols-3 gap-3.5"></div>
+
+        <!-- Difference Callout -->
+        <div id="simDiffCallout" class="rounded-xl p-3.5 border text-xs sm:text-sm leading-relaxed"></div>
+      </section>
+
+      <!-- Simulation Charts -->
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+          <h3 class="text-sm font-bold text-slate-900 mb-2">累計収支の推移（戦略ごとの差）</h3>
+          <div class="relative h-72"><canvas id="simProfitChart"></canvas></div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4">
+          <h3 class="text-sm font-bold text-slate-900 mb-2">回収率 (%) の比較</h3>
+          <div class="relative h-72"><canvas id="simRoiChart"></canvas></div>
+        </div>
+      </section>
+
+      <!-- Real Historical Data Table -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="px-4 py-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <h3 id="simTableTitle" class="text-sm font-bold text-slate-900">年別 公式確定実績データ</h3>
+          <span id="simSourceNote" class="text-[11px] text-slate-500"></span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="w-full text-xs sm:text-sm min-w-[740px]">
+            <thead id="simTableHead" class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left"></thead>
+            <tbody id="simTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 1,067-RACE MODEL OPTIMIZATION & CALIBRATION REPORT -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="flask-conical" class="w-4 h-4 text-sky-600"></i>
+              <span>実レース1,067件によるモデル反復微修正レポート（v1 → v4完成版）</span>
+            </h2>
+            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">
+              学習期間：2026/12/24〜12/27（671戦） ／ 未知検証期間：2026/12/28〜12/29（396戦・Boatrace Open API公式確定実績）
+            </p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">v4適用済（L2=2.0）</span>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-[10px] text-slate-500">Log-Loss（誤差・低いほど高精度）</div>
+            <div class="text-xl font-bold tabular-nums text-emerald-600 mt-0.5">1.4115 → 1.2447</div>
+            <div class="text-[10px] text-slate-500">v1比 <strong>-11.8%</strong> 誤差削減</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-[10px] text-slate-500">Top2以内 的中率（未知396戦）</div>
+            <div class="text-xl font-bold tabular-nums text-sky-700 mt-0.5">67.2% → 75.0%</div>
+            <div class="text-[10px] text-slate-500">v1比 <strong>+7.8pt</strong> 向上</div>
+          </div>
+          <div class="bg-emerald-50 rounded-xl p-3 border border-emerald-200">
+            <div class="text-[10px] text-emerald-800">高確信フィルタ（p≥62%・137戦）</div>
+            <div class="text-xl font-bold tabular-nums text-emerald-700 mt-0.5">的中 78.1%</div>
+            <div class="text-[10px] text-emerald-700">単勝回収率 <strong>98.1%</strong>（控除後75%比 +23.1pt）</div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-[10px] text-slate-500">発見された最大エッジ要因</div>
+            <div class="text-sm font-bold text-slate-900 mt-1">F持ち(-0.67) / スリット凹み</div>
+            <div class="text-[10px] text-slate-500">場別イン率(+1.71)・ダッシュST(+0.41)</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto table-scroll">
+          <table class="w-full text-xs min-w-[720px]">
+            <thead class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left">
+              <tr>
+                <th class="px-2.5 py-2">モデルバージョン</th>
+                <th class="px-2.5 py-2 text-right">Log-Loss</th>
+                <th class="px-2.5 py-2 text-right">Brier</th>
+                <th class="px-2.5 py-2 text-right">Top1的中率</th>
+                <th class="px-2.5 py-2 text-right">Top2的中率</th>
+                <th class="px-2.5 py-2 text-right">全戦単勝回収</th>
+                <th class="px-2.5 py-2 text-right bg-emerald-50 text-emerald-900">高確信(≥62%)的中/回収</th>
+              </tr>
+            </thead>
+            <tbody id="modelIterTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">確率キャリブレーション検証（未知396戦＝2,376艇）</div>
+            <div class="relative h-60"><canvas id="calibrationChart"></canvas></div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">全1,067戦 コース別1着率 &amp; 3連単配当帯分布</div>
+            <div class="relative h-60"><canvas id="patternDistChart"></canvas></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2,314-RACE × 12,000-PATTERN REGIME-SWITCHING ANALYSIS -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="git-branch" class="w-4 h-4 text-emerald-600"></i>
+              <span>2,314戦 × 12,000パターン探索：条件（変数）別・最適モデル自動選択</span>
+            </h2>
+            <p class="text-[11px] sm:text-xs text-slate-500 mt-0.5">
+              期間：2026/12/16〜12/29（14日間・学習1,582戦 / 未知検証732戦）。30変数（天気・風・波・気温・水温・曜日・年齢・体重・地元支部・機力・ST凹み・直前R結果）で6モデルを競わせ、<strong>状況別に1位が逆転する現象</strong>を検証。
+            </p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-[11px] font-bold">12,000通り検証済</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3">
+            <div class="font-bold text-emerald-900">最良ブレンド（Pattern #8237）</div>
+            <div class="text-lg font-bold tabular-nums text-emerald-700 mt-0.5">LL 1.2493 / 高確信74.3%</div>
+            <div class="text-[11px] text-emerald-800 mt-1">高確信261戦で単勝回収率 <strong>95.7%</strong>（控除後75%比 +20.7pt）。M4(42.5%)+M5(27.6%)+M6(16.4%)+M2(10.0%)の統合が最強。</div>
+          </div>
+          <div class="bg-rose-50 border border-rose-200 rounded-xl p-3">
+            <div class="font-bold text-rose-900">最悪ブレンド（Pattern #9434）</div>
+            <div class="text-lg font-bold tabular-nums text-rose-700 mt-0.5">LL 1.4677（誤差 +17.5%悪化）</div>
+            <div class="text-[11px] text-rose-800 mt-1">M1（コース固定のみ）に92.1%依存＋過学習温度1.32。F持ち・機力・ST・天候を無視したため大敗。</div>
+          </div>
+          <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-3">
+            <div class="font-bold text-indigo-900">逆転採用（レジーム切替の発見）</div>
+            <div class="text-sm font-bold text-indigo-800 mt-1">単体下位モデルが特定条件で単独1位</div>
+            <div class="text-[11px] text-indigo-900 mt-1">全体5位のM6（30変数）が<strong>強風(≥4m)で1位(57.3%的中)</strong>。M2（年齢・体重・地力）が<strong>土日開催で1位</strong>。</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto table-scroll">
+          <table class="w-full text-xs min-w-[740px]">
+            <thead class="bg-slate-50 text-slate-600 border-b border-slate-200 text-left">
+              <tr>
+                <th class="px-2.5 py-2">レース条件（レジーム変数）</th>
+                <th class="px-2.5 py-2 text-right">検証数</th>
+                <th class="px-2.5 py-2 bg-emerald-50 text-emerald-900">採用：最適モデル</th>
+                <th class="px-2.5 py-2 text-right bg-emerald-50 text-emerald-900">最適LL / 的中</th>
+                <th class="px-2.5 py-2 text-rose-800">最悪モデル</th>
+                <th class="px-2.5 py-2 text-right">誤差改善幅</th>
+              </tr>
+            </thead>
+            <tbody id="regimeMatrixBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">6モデル単体 vs 12,000パターン最良/最悪（Log-Loss比較）</div>
+            <div class="relative h-60"><canvas id="regimeCompareChart"></canvas></div>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">なぜ効くのか：M6統合モデルの上位変数重要度（|重み|）</div>
+            <div class="relative h-60"><canvas id="featureImpChart"></canvas></div>
+          </div>
+        </div>
+
+        <div class="text-[11px] text-slate-500 leading-relaxed bg-slate-50 rounded-xl p-3 border border-slate-200">
+          <strong>対象データの範囲について：</strong>上記2,314戦・12,000パターン探索は公開APIから取得できるボートレース公式確定データ（天気・風・波・気温・水温・曜日・年齢・体重・支部・機力・ST・F数・直前R結果）で実測したものです。競馬（馬体重・馬齢・馬身・騎手・湿度）や競輪（バンク・天候・選手年齢・ライン）についても、<code>fetch_racing_data.py</code> で日々のデータを蓄積すれば同じ多変数・レジーム切替ロジックにそのまま接続できます。
+        </div>
+      </section>
+
+      <!-- NEW #1 ALL-TIME RECORD: FREE PREVIEWS/V2 (EXHIBITION TIME/ST/COURSE/TILT) + 10YR ELO -->
+
+
+      <details id="legacyArchiveDetails" class="bg-slate-900/90 border border-slate-700/80 rounded-2xl overflow-hidden shadow-lg">
+        <summary class="cursor-pointer select-none px-4 py-3 flex items-center justify-between text-xs sm:text-sm font-bold text-slate-200 hover:bg-slate-800/70 transition">
+          <span class="flex items-center gap-2">
+            <i data-lucide="archive" class="w-4 h-4 text-slate-400"></i>
+            <span>詳細データ・旧世代モデルの検証アーカイブを開く（EV帯ヒートマップ / 189v全表 / 旧57v〜168v）</span>
+          </span>
+          <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400 border border-slate-600">クリックで開閉</span>
+        </summary>
+        <div class="p-3 sm:p-4 space-y-5 border-t border-slate-800">
+<!-- 189v LEAK-FREE EV_PROXY VALIDATION & ROI>100% ZONES -->
       <div id="ev189vCard" class="bg-gradient-to-br from-emerald-950/60 via-slate-900/95 to-sky-950/55 rounded-2xl p-4 sm:p-5 space-y-3 shadow-2xl border-2 border-emerald-400/80">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
@@ -2352,6 +2362,10 @@
           </div>
         </div>
       </section>
+
+    
+        </div>
+      </details>
 
     </div>
 
