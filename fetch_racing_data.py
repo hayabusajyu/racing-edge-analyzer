@@ -46,7 +46,7 @@ def decode_html(res: requests.Response) -> str:
         candidates.append("cp932")
     elif "utf-8" in head or "utf8" in head:
         candidates.append("utf-8")
-    # フォールバック順（厳格デコードで   が出ないものを優先）
+    # フォールバック順（厳格デコードで � が出ないものを優先）
     for enc in ["utf-8", "euc-jp", "cp932"]:
         if enc not in candidates:
             candidates.append(enc)
