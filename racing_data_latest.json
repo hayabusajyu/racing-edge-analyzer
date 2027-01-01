@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:02:08.278608+09:00",
+  "updated_at": "2027-01-01T13:26:33.670098+09:00",
   "date": "20270101",
   "keiba": [
     {
@@ -5285,11 +5285,11 @@
   ],
   "boat_previews": {
     "6_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5348,11 +5348,11 @@
       ]
     },
     "6_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5411,11 +5411,11 @@
       ]
     },
     "6_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5474,11 +5474,11 @@
       ]
     },
     "6_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5537,11 +5537,11 @@
       ]
     },
     "6_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5600,11 +5600,11 @@
       ]
     },
     "6_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5663,11 +5663,11 @@
       ]
     },
     "6_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5726,11 +5726,11 @@
       ]
     },
     "6_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5789,11 +5789,11 @@
       ]
     },
     "6_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5852,11 +5852,11 @@
       ]
     },
     "6_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5915,11 +5915,11 @@
       ]
     },
     "6_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -5978,11 +5978,11 @@
       ]
     },
     "6_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 1,
+      "wave": 3,
+      "temp": 10,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
@@ -8309,143 +8309,143 @@
       ]
     },
     "10_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.08,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.86,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.1,
+          "racer_weight": 55.8,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.93,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": -0.01,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.01,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.18,
+          "racer_weight": 52.9,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 7.06,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.18,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.99,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.21,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "10_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.04,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.86,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.04,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.89,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.09,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.08,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.14,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
+          "racer_exhibition_time": 6.96,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.11,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.07,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.01,
+          "racer_weight": 54,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.95,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "10_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8454,7 +8454,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8463,7 +8463,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8472,7 +8472,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8481,35 +8481,35 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 56.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": -0.5
         }
       ]
     },
     "10_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -8517,7 +8517,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8526,7 +8526,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8535,7 +8535,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8544,7 +8544,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8553,7 +8553,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8561,17 +8561,17 @@
       ]
     },
     "10_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8580,7 +8580,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8589,7 +8589,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8598,7 +8598,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8607,7 +8607,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8616,25 +8616,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "10_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8643,7 +8643,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8652,7 +8652,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8661,7 +8661,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8670,7 +8670,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8679,7 +8679,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8687,18 +8687,18 @@
       ]
     },
     "10_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -8706,7 +8706,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 56.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8715,7 +8715,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8724,7 +8724,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8733,7 +8733,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8742,7 +8742,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8750,17 +8750,17 @@
       ]
     },
     "10_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8769,7 +8769,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8778,8 +8778,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -8787,8 +8787,8 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -8796,7 +8796,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8805,7 +8805,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8813,17 +8813,17 @@
       ]
     },
     "10_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8832,7 +8832,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8841,7 +8841,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8850,7 +8850,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8859,7 +8859,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8868,7 +8868,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8876,17 +8876,17 @@
       ]
     },
     "10_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8895,7 +8895,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8904,7 +8904,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8913,7 +8913,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8922,7 +8922,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8931,7 +8931,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8939,17 +8939,17 @@
       ]
     },
     "10_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8958,7 +8958,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8967,7 +8967,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8976,8 +8976,8 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -8985,7 +8985,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -8994,7 +8994,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9002,17 +9002,17 @@
       ]
     },
     "10_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 9,
+      "wind_dir": 2,
+      "wave": 9,
+      "temp": 7,
+      "water_temp": 5,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9021,7 +9021,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9030,7 +9030,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9039,7 +9039,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9048,7 +9048,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9057,7 +9057,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9065,143 +9065,143 @@
       ]
     },
     "14_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": -0.07,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.98,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.01,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.9,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.01,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.98,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.07,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
+          "racer_exhibition_time": 7.04,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.09,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.02,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.29,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
+          "racer_exhibition_time": 7.05,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "14_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.11,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.91,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.14,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
+          "racer_exhibition_time": 7.02,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.06,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.98,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.1,
+          "racer_weight": 57.3,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.99,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.08,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.04,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.13,
+          "racer_weight": 55.4,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.01,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "14_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9210,7 +9210,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9219,7 +9219,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9228,17 +9228,17 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9246,25 +9246,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": 3
         }
       ]
     },
     "14_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9273,7 +9273,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9282,7 +9282,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9291,7 +9291,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9300,8 +9300,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9309,25 +9309,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "14_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9336,8 +9336,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9345,8 +9345,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 49.5,
+          "racer_weight_adjustment": 2.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9354,7 +9354,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9363,8 +9363,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9372,7 +9372,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9380,17 +9380,17 @@
       ]
     },
     "14_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9399,7 +9399,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9408,7 +9408,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9417,7 +9417,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9426,7 +9426,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9435,7 +9435,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9443,17 +9443,17 @@
       ]
     },
     "14_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9462,7 +9462,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9471,7 +9471,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9480,7 +9480,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9489,8 +9489,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9498,7 +9498,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9506,17 +9506,17 @@
       ]
     },
     "14_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9525,7 +9525,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9534,7 +9534,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9543,8 +9543,8 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9552,7 +9552,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9561,7 +9561,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9569,17 +9569,17 @@
       ]
     },
     "14_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 57.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9588,7 +9588,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9597,7 +9597,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9606,7 +9606,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9615,7 +9615,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9624,7 +9624,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9632,18 +9632,18 @@
       ]
     },
     "14_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9651,8 +9651,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9660,7 +9660,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9669,7 +9669,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9678,7 +9678,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9687,7 +9687,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9695,17 +9695,17 @@
       ]
     },
     "14_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9714,7 +9714,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9723,8 +9723,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9732,8 +9732,8 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 49.5,
+          "racer_weight_adjustment": 2.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9741,7 +9741,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9750,7 +9750,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9758,17 +9758,17 @@
       ]
     },
     "14_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 3,
+      "wave": 5,
+      "temp": 9,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9777,8 +9777,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -9786,7 +9786,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9795,7 +9795,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9804,7 +9804,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -9813,7 +9813,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11333,17 +11333,17 @@
       ]
     },
     "17_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11352,7 +11352,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11361,8 +11361,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11370,7 +11370,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11379,8 +11379,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11388,7 +11388,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11396,17 +11396,17 @@
       ]
     },
     "17_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11415,7 +11415,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11424,7 +11424,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11433,7 +11433,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11442,7 +11442,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11451,7 +11451,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11459,17 +11459,17 @@
       ]
     },
     "17_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11478,7 +11478,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11487,7 +11487,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11496,7 +11496,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11505,7 +11505,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11514,7 +11514,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11522,17 +11522,17 @@
       ]
     },
     "17_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11541,7 +11541,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11550,7 +11550,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11559,7 +11559,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11568,7 +11568,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11577,7 +11577,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11585,17 +11585,17 @@
       ]
     },
     "17_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11604,7 +11604,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11613,7 +11613,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11622,7 +11622,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11631,7 +11631,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11640,25 +11640,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "17_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11667,8 +11667,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11676,8 +11676,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11685,7 +11685,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11694,8 +11694,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50,
+          "racer_weight_adjustment": 2,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11703,7 +11703,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11711,17 +11711,17 @@
       ]
     },
     "17_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11730,7 +11730,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11739,7 +11739,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11748,7 +11748,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11757,7 +11757,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11766,7 +11766,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11774,17 +11774,17 @@
       ]
     },
     "17_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11793,7 +11793,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11802,8 +11802,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11811,7 +11811,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11820,7 +11820,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11829,25 +11829,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "17_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11856,8 +11856,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11865,7 +11865,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11874,7 +11874,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11883,7 +11883,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11892,7 +11892,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11900,17 +11900,17 @@
       ]
     },
     "17_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11919,7 +11919,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11928,7 +11928,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11937,7 +11937,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11946,8 +11946,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -11955,7 +11955,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11963,17 +11963,17 @@
       ]
     },
     "17_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11982,7 +11982,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -11991,7 +11991,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12000,7 +12000,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12009,7 +12009,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12018,7 +12018,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12026,17 +12026,17 @@
       ]
     },
     "17_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 4,
+      "wind_dir": 15,
+      "wave": 4,
+      "temp": 3,
+      "water_temp": 13,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12045,7 +12045,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12054,7 +12054,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12063,7 +12063,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12072,7 +12072,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12081,7 +12081,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12089,152 +12089,152 @@
       ]
     },
     "18_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": -0.2,
+          "racer_weight": 56.7,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.03,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": -0.04,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.05,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": -0.02,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.98,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.24,
+          "racer_weight": 53.6,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.03,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.31,
+          "racer_weight": 54.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.06,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.28,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.91,
+          "racer_tilt_adjustment": 0.5
         }
       ]
     },
     "18_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.07,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
+          "racer_exhibition_time": 7.2,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": -0.03,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
+          "racer_exhibition_time": 6.99,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.11,
+          "racer_weight": 55.5,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 7.06,
+          "racer_tilt_adjustment": 0.5
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_course_number": 4,
+          "racer_start_timing": -0.07,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
+          "racer_exhibition_time": 7.1,
+          "racer_tilt_adjustment": 0.5
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": -0.06,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.09,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.02,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
+          "racer_exhibition_time": 6.96,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "18_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12243,7 +12243,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12252,7 +12252,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12261,7 +12261,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12270,7 +12270,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12278,18 +12278,18 @@
       ]
     },
     "18_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12297,7 +12297,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12306,7 +12306,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12315,7 +12315,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12324,7 +12324,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12333,7 +12333,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12341,17 +12341,17 @@
       ]
     },
     "18_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12360,7 +12360,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12369,7 +12369,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12378,7 +12378,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12387,7 +12387,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 57.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12396,7 +12396,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12404,17 +12404,17 @@
       ]
     },
     "18_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12423,7 +12423,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 56,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12432,7 +12432,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12441,7 +12441,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12450,7 +12450,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12459,7 +12459,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12467,17 +12467,17 @@
       ]
     },
     "18_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12486,8 +12486,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12495,7 +12495,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12504,7 +12504,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12513,7 +12513,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12522,7 +12522,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12530,18 +12530,18 @@
       ]
     },
     "18_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12549,7 +12549,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12558,8 +12558,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12567,7 +12567,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12576,7 +12576,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12585,7 +12585,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12593,17 +12593,17 @@
       ]
     },
     "18_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12612,7 +12612,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12621,7 +12621,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12630,7 +12630,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12639,7 +12639,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12648,7 +12648,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12656,17 +12656,17 @@
       ]
     },
     "18_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12675,7 +12675,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12684,7 +12684,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12693,7 +12693,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12702,8 +12702,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12711,7 +12711,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12719,17 +12719,17 @@
       ]
     },
     "18_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12738,7 +12738,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12747,7 +12747,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12756,7 +12756,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12765,8 +12765,8 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -12774,7 +12774,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12782,17 +12782,17 @@
       ]
     },
     "18_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 5,
+      "wind_dir": 5,
+      "wave": 5,
+      "temp": 3,
+      "water_temp": 12,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12801,7 +12801,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12810,7 +12810,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.9,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12819,7 +12819,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12828,7 +12828,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 56.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -12837,7 +12837,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14357,143 +14357,143 @@
       ]
     },
     "21_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": -0.01,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.9,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.07,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.93,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.02,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.92,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": -0.21,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 7.01,
+          "racer_tilt_adjustment": 0.5
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": -0.15,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 7.01,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": -0.15,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
+          "racer_exhibition_time": 7.03,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "21_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.02,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.95,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": -0.03,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.99,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.05,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 7.03,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.13,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.92,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.11,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
+          "racer_exhibition_time": 6.94,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_course_number": 6,
+          "racer_start_timing": 0.17,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
+          "racer_exhibition_time": 6.92,
+          "racer_tilt_adjustment": -0.5
         }
       ]
     },
     "21_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14502,7 +14502,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14511,7 +14511,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14520,7 +14520,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14529,7 +14529,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14538,7 +14538,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14546,17 +14546,17 @@
       ]
     },
     "21_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14565,7 +14565,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14574,7 +14574,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14583,7 +14583,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14592,7 +14592,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14601,7 +14601,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14609,17 +14609,17 @@
       ]
     },
     "21_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14628,7 +14628,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14637,8 +14637,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -14646,7 +14646,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14655,7 +14655,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14664,7 +14664,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14672,17 +14672,17 @@
       ]
     },
     "21_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14691,8 +14691,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -14700,7 +14700,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14709,7 +14709,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14718,7 +14718,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14727,7 +14727,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14735,17 +14735,17 @@
       ]
     },
     "21_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14754,7 +14754,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14763,8 +14763,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -14772,7 +14772,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14781,7 +14781,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14790,7 +14790,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14798,17 +14798,17 @@
       ]
     },
     "21_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 55.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14817,7 +14817,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14826,7 +14826,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14835,7 +14835,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14844,7 +14844,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14853,25 +14853,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "21_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14880,7 +14880,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14889,7 +14889,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14898,7 +14898,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14907,7 +14907,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14916,7 +14916,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14924,17 +14924,17 @@
       ]
     },
     "21_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14943,7 +14943,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14952,7 +14952,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14961,7 +14961,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14970,7 +14970,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14979,7 +14979,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -14987,17 +14987,17 @@
       ]
     },
     "21_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15006,7 +15006,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15015,7 +15015,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15024,7 +15024,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.3,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15033,7 +15033,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15042,7 +15042,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15050,17 +15050,17 @@
       ]
     },
     "21_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 7,
+      "wave": 7,
+      "temp": 2.9,
+      "water_temp": 7.6,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15069,7 +15069,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15078,7 +15078,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15087,7 +15087,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15096,7 +15096,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15105,7 +15105,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15113,144 +15113,144 @@
       ]
     },
     "23_1": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.07,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.81,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.13,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_exhibition_time": 6.77,
+          "racer_tilt_adjustment": -0.5
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.12,
+          "racer_weight": 46,
+          "racer_weight_adjustment": 1,
+          "racer_exhibition_time": 6.87,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.47,
+          "racer_weight": 47.7,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.86,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.09,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.84,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.18,
+          "racer_weight": 47.4,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.85,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "23_2": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 1,
+          "racer_start_timing": 0.1,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.82,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 2,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 2,
+          "racer_start_timing": 0.12,
+          "racer_weight": 47,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.79,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 3,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 3,
+          "racer_start_timing": 0.17,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.77,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 4,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 4,
+          "racer_start_timing": 0.08,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.78,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 5,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 5,
+          "racer_start_timing": 0.12,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.86,
           "racer_tilt_adjustment": 0
         },
         {
           "racer_boat_number": 6,
-          "racer_course_number": null,
-          "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_course_number": 6,
+          "racer_start_timing": 0.22,
+          "racer_weight": 49.2,
           "racer_weight_adjustment": 0,
-          "racer_exhibition_time": 0,
+          "racer_exhibition_time": 6.92,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "23_3": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 49.5,
+          "racer_weight_adjustment": 2.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15258,7 +15258,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15267,7 +15267,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15276,7 +15276,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15285,34 +15285,34 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": 0.5
         },
         {
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 59.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
-          "racer_tilt_adjustment": 0
+          "racer_tilt_adjustment": -0.5
         }
       ]
     },
     "23_4": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15321,7 +15321,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15330,7 +15330,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15339,7 +15339,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15348,7 +15348,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15357,7 +15357,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 49.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15365,17 +15365,17 @@
       ]
     },
     "23_5": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15384,7 +15384,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15393,7 +15393,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15402,8 +15402,8 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15411,7 +15411,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15420,7 +15420,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15428,17 +15428,17 @@
       ]
     },
     "23_6": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.1,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15447,7 +15447,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15456,7 +15456,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15465,7 +15465,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15474,7 +15474,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15483,25 +15483,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "23_7": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15510,7 +15510,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15519,7 +15519,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15528,7 +15528,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15537,7 +15537,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 47.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15546,7 +15546,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15554,18 +15554,18 @@
       ]
     },
     "23_8": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 46,
+          "racer_weight_adjustment": 1,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15573,8 +15573,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 49.5,
+          "racer_weight_adjustment": 2.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15582,8 +15582,8 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15591,7 +15591,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 49.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15600,7 +15600,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15609,25 +15609,25 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 44.5,
+          "racer_weight_adjustment": 2.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "23_9": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.5,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15636,7 +15636,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 54.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15645,7 +15645,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 47.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15654,7 +15654,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15663,7 +15663,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 47,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15672,7 +15672,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15680,17 +15680,17 @@
       ]
     },
     "23_10": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15699,8 +15699,8 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15708,7 +15708,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.6,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15717,7 +15717,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15726,7 +15726,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15735,7 +15735,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15743,17 +15743,17 @@
       ]
     },
     "23_11": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15762,7 +15762,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15771,7 +15771,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 57,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15780,7 +15780,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15789,7 +15789,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15798,26 +15798,26 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 51.5,
+          "racer_weight_adjustment": 0.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         }
       ]
     },
     "23_12": {
-      "wind": 0,
-      "wind_dir": null,
-      "wave": 0,
-      "temp": 0,
-      "water_temp": 0,
+      "wind": 7,
+      "wind_dir": 4,
+      "wave": 7,
+      "temp": 2,
+      "water_temp": 8,
       "boats": [
         {
           "racer_boat_number": 1,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
-          "racer_weight_adjustment": 0,
+          "racer_weight": 50.5,
+          "racer_weight_adjustment": 1.5,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
         },
@@ -15825,7 +15825,7 @@
           "racer_boat_number": 2,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.2,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15834,7 +15834,7 @@
           "racer_boat_number": 3,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.7,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15843,7 +15843,7 @@
           "racer_boat_number": 4,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15852,7 +15852,7 @@
           "racer_boat_number": 5,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 53.8,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -15861,7 +15861,7 @@
           "racer_boat_number": 6,
           "racer_course_number": null,
           "racer_start_timing": null,
-          "racer_weight": 0,
+          "racer_weight": 52.4,
           "racer_weight_adjustment": 0,
           "racer_exhibition_time": 0,
           "racer_tilt_adjustment": 0
@@ -16626,14 +16626,14 @@
     }
   },
   "live_weather_open_meteo": {
-    "time": "2027-01-01T09:00",
+    "time": "2027-01-01T13:15",
     "interval": 900,
-    "temperature_2m": 8.0,
-    "relative_humidity_2m": 63,
-    "precipitation": 0.03,
-    "pressure_msl": 1003.9,
-    "wind_speed_10m": 19.4,
-    "wind_direction_10m": 288
+    "temperature_2m": 6.3,
+    "relative_humidity_2m": 47,
+    "precipitation": 0.0,
+    "pressure_msl": 1006.4,
+    "wind_speed_10m": 21.0,
+    "wind_direction_10m": 275
   },
   "surface_bias": {
     "boat": {},
