@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:26:33.670098+09:00",
+  "updated_at": "2027-01-01T17:00:01.174989+09:00",
   "date": "20270101",
   "keiba": [
     {
@@ -16626,14 +16626,14 @@
     }
   },
   "live_weather_open_meteo": {
-    "time": "2027-01-01T13:15",
+    "time": "2027-01-01T16:45",
     "interval": 900,
-    "temperature_2m": 6.3,
-    "relative_humidity_2m": 47,
+    "temperature_2m": 5.2,
+    "relative_humidity_2m": 53,
     "precipitation": 0.0,
-    "pressure_msl": 1006.4,
-    "wind_speed_10m": 21.0,
-    "wind_direction_10m": 275
+    "pressure_msl": 1010.5,
+    "wind_speed_10m": 16.1,
+    "wind_direction_10m": 290
   },
   "surface_bias": {
     "boat": {},
